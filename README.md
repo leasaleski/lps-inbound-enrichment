@@ -1,12 +1,12 @@
-# LPS inbound enrichment
+# Rev inbound enrichment
 
-See [skills/lps-inbound-enrichment/README.md](skills/lps-inbound-enrichment/README.md).
+See [skills/rev-inbound-enrichment/README.md](skills/rev-inbound-enrichment/README.md).
 
 ## Install in Claude Code
 
 ```
-/plugin marketplace add leasaleski/lps-inbound-enrichment
-/plugin install lps-inbound-enrichment@lps-inbound-enrichment
+/plugin marketplace add leasaleski/rev-inbound-enrichment
+/plugin install rev-inbound-enrichment@rev-inbound-enrichment
 ```
 
-Then type `/lps-inbound-enrichment`.
+Then type `/rev-inbound-enrichment`.

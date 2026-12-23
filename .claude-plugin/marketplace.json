@@ -1,13 +1,13 @@
 {
-  "name": "lps-inbound-enrichment",
+  "name": "rev-inbound-enrichment",
   "owner": {
     "name": "Lea Saleski"
   },
   "plugins": [
     {
-      "name": "lps-inbound-enrichment",
-      "source": "./skills/lps-inbound-enrichment",
-      "description": "Build an inbound enrichment box for one company: paste any inbound email and see the person, the company and how well they fit that company's ICP, with who else to reach and a suggested reply. Fields come from the company's own ICP. Loads 3 to 5 people from their top accounts, and runs any other email live on Sumble. Works alone or as the Inbound tab of lps-account-brief."
+      "name": "rev-inbound-enrichment",
+      "source": "./skills/rev-inbound-enrichment",
+      "description": "Build an inbound enrichment box for one company: paste any inbound email and see the person, the company and how well they fit that company's ICP, with who else to reach and a suggested reply. Fields come from the company's own ICP. Loads 3 to 5 people from their top accounts, and runs any other email live on Sumble. Works alone or as the Inbound tab of rev-account-brief."
     }
   ]
 }

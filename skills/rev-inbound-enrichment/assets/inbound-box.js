@@ -1,4 +1,4 @@
-/* Inbound enrichment box. Works on its own page and inside lps-account-brief.
+/* Inbound enrichment box. Works on its own page and inside rev-account-brief.
    Every email goes through the same steps, whether it was run ahead of time (DATA.results)
    or is typed in now, which calls the viewer's own Sumble connector from the page. */
 window.InboundBox = (() => {
@@ -282,7 +282,7 @@ window.InboundBox = (() => {
 
   const FAIL = (e, DATA, p) => {
     const s = esc(DATA.connector || "Sumble");
-    const ask = `<div class="ibx-cmd"><code>/lps-inbound-enrichment ${esc(p.email)}</code><button class="btn sm" data-cmd>Copy</button></div>`;
+    const ask = `<div class="ibx-cmd"><code>/rev-inbound-enrichment ${esc(p.email)}</code><button class="btn sm" data-cmd>Copy</button></div>`;
     const m = {
       no_connector: `This view can't reach Sumble. Open the page on claude.ai with the ${s} connector on, or have Claude run it and add it here:${ask}`,
       server_not_connected: `The ${s} connector isn't on for your Claude account. Add it in Settings, Connectors, then run this again.`,

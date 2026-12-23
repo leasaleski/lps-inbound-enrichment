@@ -1,13 +1,13 @@
 ---
-name: lps-inbound-enrichment
-description: "Build an inbound enrichment box for one company: paste any inbound email and see the person, the company, and how well they fit THAT company's ICP, with who else to reach and a suggested reply. The enrichment fields are chosen from the company's own ICP, never generic. Loads 3 to 5 real people from their top accounts to click through, and runs any other email live on Sumble. Works on its own or as the Inbound tab of lps-account-brief. For Sumble customers and prospects; a Sumble rep running it says which account it is for. Use for /lps-inbound-enrichment, build an inbound enrichment box for {company}, enrich inbound leads against their ICP, MQL or demo request enrichment, or enrich name@company.com."
+name: rev-inbound-enrichment
+description: "Build an inbound enrichment box for one company: paste any inbound email and see the person, the company, and how well they fit THAT company's ICP, with who else to reach and a suggested reply. The enrichment fields are chosen from the company's own ICP, never generic. Loads 3 to 5 real people from their top accounts to click through, and runs any other email live on Sumble. Works on its own or as the Inbound tab of rev-account-brief. For Sumble customers and prospects; a Sumble rep running it says which account it is for. Use for /rev-inbound-enrichment, build an inbound enrichment box for {company}, enrich inbound leads against their ICP, MQL or demo request enrichment, or enrich name@company.com."
 ---
 
-# LPS inbound enrichment
+# Rev inbound enrichment
 
 Input: the **company** the box is for, and its website.
 Output: a **Sumble × {company}** page with one box. Any email that goes in comes back read
-against {company}'s ICP. `lps-account-brief` shows the same box on its Inbound tab.
+against {company}'s ICP. `rev-account-brief` shows the same box on its Inbound tab.
 
 Write to the user in plain language, one line per update.
 
@@ -141,7 +141,7 @@ deep dive. If the brief is already built, add it:
 python3 {brief_skill_dir}/scripts/brief.py attach --page sumble_brief/{slug}/sumble-brief.html
 ```
 
-This needs `lps-account-brief` 1.4.0 or later. If it is older, ask the user to update it.
+This needs `rev-account-brief` 1.4.0 or later. If it is older, ask the user to update it.
 
 **On its own.** Publish `{work}/inbound.html` as an artifact, `index.html`.
 
