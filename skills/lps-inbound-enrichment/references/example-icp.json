@@ -1,0 +1,167 @@
+{
+ "example": true,
+ "company": "Acme Warehouse Cloud",
+ "website": "https://acme.example",
+ "connector": "Sumble",
+ "icp": {
+  "summary": "Acme sells warehouse software to retailers and distributors with 500 or more people. It replaces older on-premise warehouse systems, usually inside a wider transformation program.",
+  "sources": [
+   {
+    "label": "Acme: who it's for",
+    "url": "https://acme.example/solutions"
+   },
+   {
+    "label": "Acme profile in Sumble",
+    "url": "https://sumble.com/account/alert-prompts"
+   }
+  ]
+ },
+ "customers": [
+  "example.com"
+ ],
+ "personas": [
+  {
+   "name": "Supply chain leader",
+   "functions": [
+    "Procurement & Supply Chain",
+    "Operations"
+   ],
+   "titles": [
+    "supply chain",
+    "warehouse",
+    "distribution",
+    "logistics"
+   ],
+   "levels": [
+    "CXO",
+    "SVP",
+    "VP",
+    "Senior Director",
+    "Director",
+    "Head"
+   ],
+   "why": "Owns the warehouse system and its budget."
+  },
+  {
+   "name": "Business systems owner",
+   "functions": [
+    "Business Systems"
+   ],
+   "titles": [
+    "erp",
+    "enterprise applications"
+   ],
+   "levels": [
+    "VP",
+    "Senior Director",
+    "Director",
+    "Head",
+    "Senior Manager",
+    "Manager"
+   ],
+   "why": "Runs the ERP it has to connect to."
+  }
+ ],
+ "buyer_search": "Director or VP of supply chain, distribution or warehouse operations who owns the warehouse management system",
+ "jobs_query": "technology IN ('oracle-wms','manhattan','manhattan-wms') OR project IN ('digital_transformation','cloud_migration')",
+ "default_say": "Tell me how your warehouses run today and I'll show you what similar teams changed first.",
+ "fields": [
+  {
+   "label": "Older warehouse system",
+   "group": "fit",
+   "why": "The system Acme replaces most often.",
+   "icp_line": "We win against on-premise warehouse systems",
+   "measure": {
+    "type": "advanced_query",
+    "term": "technology IN ('oracle-wms','manhattan','manhattan-wms')"
+   },
+   "strong": 3,
+   "say": "I saw {account} runs an older warehouse system, which is where most of our customers started.",
+   "weight": 2
+  },
+  {
+   "label": "Digital transformation program",
+   "group": "timing",
+   "why": "Warehouse systems get replaced as part of a wider program.",
+   "icp_line": "Deals start inside a transformation program",
+   "measure": {
+    "type": "project",
+    "term": "digital_transformation"
+   },
+   "strong": 3,
+   "say": "I saw {account} has a digital transformation program under way, and that's usually when the warehouse system is reviewed.",
+   "weight": 2
+  },
+  {
+   "label": "Moving to the cloud",
+   "group": "timing",
+   "why": "Acme is cloud only, so this removes the main objection.",
+   "icp_line": "Cloud only, no on-premise option",
+   "measure": {
+    "type": "project",
+    "term": "cloud_migration"
+   },
+   "strong": 3,
+   "say": "I saw {account} is moving systems to the cloud."
+  },
+  {
+   "label": "Uses SAP",
+   "group": "fit",
+   "why": "Acme connects to SAP out of the box.",
+   "icp_line": "Prebuilt SAP connector",
+   "measure": {
+    "type": "technology",
+    "term": "sap"
+   },
+   "strong": 5
+  },
+  {
+   "label": "Uses NetSuite",
+   "group": "fit",
+   "why": "The other ready-made connector.",
+   "icp_line": "Prebuilt NetSuite connector",
+   "measure": {
+    "type": "technology",
+    "term": "netsuite"
+   },
+   "strong": 3
+  },
+  {
+   "label": "Supply chain team",
+   "group": "fit",
+   "why": "No team means nobody to run it.",
+   "icp_line": "Needs an operations owner",
+   "measure": {
+    "type": "job_function",
+    "term": "Procurement & Supply Chain"
+   },
+   "strong": 10
+  },
+  {
+   "label": "Right size",
+   "group": "fit",
+   "why": "Deals under 500 people rarely close.",
+   "icp_line": "500 or more employees",
+   "measure": {
+    "type": "account",
+    "attr": "employee_count",
+    "min": 500
+   },
+   "generic": true
+  },
+  {
+   "label": "Too small",
+   "group": "disqualifier",
+   "why": "Under 100 people, a spreadsheet does the job.",
+   "icp_line": "Not for small shops",
+   "measure": {
+    "type": "account",
+    "attr": "employee_count",
+    "max": 99
+   }
+  }
+ ],
+ "examples": [
+  "name@topaccount.example"
+ ]
+}

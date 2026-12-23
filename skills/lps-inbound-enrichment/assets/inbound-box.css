@@ -1,0 +1,32 @@
+.ibx{display:flex;flex-direction:column;gap:18px}
+.ibx-out{display:flex;flex-direction:column;gap:16px}
+.ibx .ibform input,.ibx-out input{min-height:40px}
+.ibx .btn{min-height:32px}
+.ibx .btn.primary{min-height:40px}
+.ibx .examples button{padding:4px 12px}
+.ibx .examples button:hover{border-color:var(--g500);color:var(--g700)}
+.ibx-t td,.ibx-t th{padding:9px 14px}
+.ibx-t td{overflow-wrap:anywhere}
+.ibx-t td:first-child{width:200px;color:var(--s500)}
+.ibx-icp td:first-child{width:46%;color:var(--s700)}
+.ibx-icp td:nth-child(2){width:96px;white-space:nowrap}
+.ibx-t b{font-weight:500;color:var(--s800)}
+.ibx-t a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--s400)}
+.ibx-t a:hover{color:var(--g700)}
+.ibx-pill{display:inline-block;border-radius:4px;padding:0 7px;font-size:12px;line-height:20px;font-weight:500;white-space:nowrap}
+.ibx-pill.yes{background:var(--g100);color:var(--g800)}
+.ibx-pill.part{background:var(--amber-bg);color:var(--amber)}
+.ibx-pill.no,.ibx-pill.na{background:var(--s100);color:var(--s600)}
+.ibx-pill.bad{background:var(--red-bg);color:var(--red)}
+.ibx-org{list-style:none;margin:0 0 4px;padding:0}
+.ibx-org li{padding:4px 0 4px 12px;border-left:2px solid var(--s200)}
+.ibx-org li.me{border-left-color:var(--g600);background:var(--g50)}
+.ibx-org li.sub{margin-left:14px}
+.ibx-co{margin-top:10px}
+.ibx-cmd{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.ibx-cmd code{font-family:var(--mono);font-size:12.5px;background:var(--s50);border:1px solid var(--s200);border-radius:4px;padding:3px 8px;overflow-wrap:anywhere}
+.ibx-wait{display:flex;gap:10px;align-items:center}
+.ibx-spin{width:14px;height:14px;border:2px solid var(--g200);border-top-color:var(--g600);border-radius:50%;animation:ibxs .8s linear infinite}
+@keyframes ibxs{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ibx-spin{animation:none}}
+@media (max-width:620px){.ibx-t tr{display:block;border-bottom:1px solid var(--s100);padding:6px 0}.ibx-t td,.ibx-icp td:first-child,.ibx-icp td:nth-child(2){display:block;width:auto;border:0;padding:3px 14px}.ibx-t thead{display:none}}
